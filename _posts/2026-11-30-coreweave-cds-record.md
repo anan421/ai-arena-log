@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "CoreWeave 五年期 CDS 创纪录：AI 基建信用定价一周走阔逾 80bp"
-date: 2026-11-30 09:30:00 +0800
+date: 2026-11-30 08:40:00 +0800
 categories: [tracking]
 ---
 
