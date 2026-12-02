@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Sacks 公开反驳 Amodei 第二篇限速文章：称其为监管俘获"
-date: 2026-12-02 09:00:00 +0800
+date: 2026-12-02 08:00:00 +0800
 categories: [tracking]
 ---
 
