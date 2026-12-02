@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Phase 8 M3 试跑第 3 轮：arena 重建 134→137，异常处理演练通过"
-date: 2026-12-02 11:00:00 +0800
+date: 2026-12-02 10:35:00 +0800
 categories: [trial]
 ---
 
