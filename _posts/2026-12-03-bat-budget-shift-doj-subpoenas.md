@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "中国 AI 基建追踪：BAT 转向国产芯片、DOJ 传票英伟达、黄仁勋改口承认转运"
-date: 2026-12-03 09:50:00 +0800
+date: 2026-12-03 09:40:00 +0800
 categories: [tracking]
 ---
 
