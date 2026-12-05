@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "白宫协议首设执行期限，NDAA 纳入三项芯片法案"
-date: 2026-12-05 09:30:00 +0800
+date: 2026-12-05 09:00:00 +0800
 categories: [tracking]
 ---
 
