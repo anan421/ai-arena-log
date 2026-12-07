@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "摩尔线程 MTT S5000 首次实现 2 万卡单体集群交付"
-date: 2026-12-07 09:50:00 +0800
+date: 2026-12-07 09:40:00 +0800
 categories: [tracking]
 ---
 
