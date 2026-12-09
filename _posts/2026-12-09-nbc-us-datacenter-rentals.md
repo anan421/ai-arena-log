@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "NBC：阿里、字节、腾讯在美国本土数据中心租用 Blackwell——11-19 规则未覆盖的第四条通道"
-date: 2026-12-09 09:45:00 +0800
+date: 2026-12-09 09:40:00 +0800
 categories: [tracking]
 ---
 
