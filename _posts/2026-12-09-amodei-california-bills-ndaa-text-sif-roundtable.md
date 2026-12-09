@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Amodei 支持加州 AI 安全法案，NDAA 妥协文本出炉，特别工作组将开关键基建网络安全圆桌"
-date: 2026-12-09 09:00:00 +0800
+date: 2026-12-09 08:55:00 +0800
 categories: [tracking]
 ---
 
