@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "NDAA 程序性投票双双失败：三项 AI 芯片法案随国防授权法案停滞"
-date: 2026-12-11 09:30:00 +0800
+date: 2026-12-11 09:00:00 +0800
 categories: [tracking]
 ---
 
