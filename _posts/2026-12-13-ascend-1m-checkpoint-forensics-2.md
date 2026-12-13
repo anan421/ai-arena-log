@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "中国 AI 基建追踪：昇腾发货破百万，Blackwell 取证实验室增至六家"
-date: 2026-12-13 09:45:00 +0800
+date: 2026-12-13 09:40:00 +0800
 categories: [tracking]
 ---
 
