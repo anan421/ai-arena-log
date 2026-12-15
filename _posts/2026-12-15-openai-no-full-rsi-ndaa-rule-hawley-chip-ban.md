@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "白宫协议晨检：OpenAI 公开拒绝 full RSI，NDAA 新规则 8 比 3 通过，Hawley 提出全面对华 AI 禁令"
-date: 2026-12-15 09:00:00 +0800
+date: 2026-12-15 08:55:00 +0800
 categories: [tracking]
 ---
 
