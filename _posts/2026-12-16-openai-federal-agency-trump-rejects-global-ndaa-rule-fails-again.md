@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "白宫协议晨检：OpenAI 公布联邦机构限速方案，Trump 拒绝全球监管体制，NDAA 规则第二次失败"
-date: 2026-12-16 09:00:00 +0800
+date: 2026-12-16 08:55:00 +0800
 categories: [tracking]
 ---
 
