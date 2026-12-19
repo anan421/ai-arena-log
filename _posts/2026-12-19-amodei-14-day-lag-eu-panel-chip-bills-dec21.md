@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "白宫协议晨检：Amodei 公布 14 天等待规则，欧盟科学小组要求全球限制 RSI"
-date: 2026-12-19 09:00:00 +0800
+date: 2026-12-19 08:50:00 +0800
 categories: [tracking]
 ---
 
