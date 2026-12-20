@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "白宫协议晨检：Anthropic 限制公开模型做预训练研究，众议院排定周一五项芯片法案表决"
-date: 2026-12-20 09:00:00 +0800
+date: 2026-12-20 08:50:00 +0800
 categories: [tracking]
 ---
 
