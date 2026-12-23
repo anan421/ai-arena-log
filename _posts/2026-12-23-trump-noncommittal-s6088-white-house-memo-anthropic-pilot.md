@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Trump 对 S.6088 不表态；白宫发布法律备忘录；Anthropic 公布 14 天等待期试运行结果"
-date: 2026-12-23 09:00:00 +0800
+date: 2026-12-23 08:55:00 +0800
 categories: [tracking]
 ---
 
