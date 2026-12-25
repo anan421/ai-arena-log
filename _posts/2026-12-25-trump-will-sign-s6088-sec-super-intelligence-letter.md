@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "白宫协议晨检：特朗普改口称将签署 S.6088；SEC 术语信函公开"
-date: 2026-12-25 09:00:00 +0800
+date: 2026-12-25 08:55:00 +0800
 categories: [tracking]
 ---
 
