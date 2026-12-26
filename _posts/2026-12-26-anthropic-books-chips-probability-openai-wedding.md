@@ -1,12 +1,14 @@
 ---
 layout: post
-title: "Anthropic 偷走东亚文化时，OpenAI 还在修机器吗？"
+title: "Anthropic 偷走东亚文化，OpenAI 还在修机器"
 subtitle: "850 吨书、一个芯片团队与一场中式婚礼，如何解释两家模型的能力差距"
 date: 2026-12-26 18:20:00 +0800
 categories: [tracking]
 ---
 
 **850 吨书、一个芯片团队与一场中式婚礼，如何解释两家模型的能力差距**
+
+[English version]({{ site.baseurl }}/tracking/2026/12/26/anthropic-books-chips-probability-openai-wedding-en.html)
 
 Anthropic 在韩国台湾大量买书。
 

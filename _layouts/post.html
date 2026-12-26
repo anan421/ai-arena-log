@@ -1,0 +1,42 @@
+---
+layout: default
+---
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-header">
+    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    <p class="post-meta">
+      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+        {{ page.date | date: date_format }}
+      </time>
+      {%- if page.author -%}
+        • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>
+      {%- endif -%}
+      • <img src="https://hits.sh/anan421.github.io/ai-arena-log{{ page.url }}.svg?style=flat-square&label=views" alt="views" style="vertical-align: middle;">
+    </p>
+  </header>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    {{ content }}
+  </div>
+
+  <hr>
+  <script src="https://giscus.app/client.js"
+        data-repo="anan421/ai-arena-log"
+        data-repo-id="R_kgDOWAPOtQ"
+        data-category="General"
+        data-category-id="DIC_kwDOWAPOtc4DOaDv"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="preferred_color_scheme"
+        data-lang="zh-CN"
+        crossorigin="anonymous"
+        async>
+  </script>
+
+  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+</article>
