@@ -28,7 +28,7 @@ description: "跟踪前沿 AI、算力和政策，记录 Agent 实验。用可�
     </article>
     <article>
       <p class="arena-label">实证研究 · Agentic Loop</p>
-      <h3><a href="{{ '/trial/2026/12/06/m3-trial-round-7-weekly-gate.html' | relative_url }}">开放实验：七天试跑如何验证和修正结论</a></h3>
+      <h3><a href="{{ '/trial/2026/12/05/m3-trial-round-7-weekly-gate.html' | relative_url }}">开放实验：七天试跑如何验证和修正结论</a></h3>
       <p>记录七轮测试的 Gate 结论、评分与修订，不只呈现成功结果。</p>
     </article>
   </div>
