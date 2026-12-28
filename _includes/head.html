@@ -1,0 +1,29 @@
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- seo -%}
+  <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/arena-growth.css" | relative_url }}">
+  <link rel="sitemap" type="application/xml" href="{{ '/sitemap.xml' | absolute_url }}">
+  {%- feed_meta -%}
+  {%- assign english_marker = '-en.html' -%}
+  {%- if page.url contains english_marker -%}
+    {%- assign zh_url = page.url | replace: '-en.html', '.html' -%}
+    {%- assign zh_post = site.posts | where: 'url', zh_url | first -%}
+    {%- if zh_post -%}
+      <link rel="alternate" hreflang="zh-CN" href="{{ zh_url | absolute_url }}">
+      <link rel="alternate" hreflang="en" href="{{ page.url | absolute_url }}">
+    {%- endif -%}
+  {%- elsif page.layout == 'post' -%}
+    {%- assign en_url = page.url | replace: '.html', '-en.html' -%}
+    {%- assign en_post = site.posts | where: 'url', en_url | first -%}
+    {%- if en_post -%}
+      <link rel="alternate" hreflang="zh-CN" href="{{ page.url | absolute_url }}">
+      <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+    {%- endif -%}
+  {%- endif -%}
+  {%- if jekyll.environment == 'production' and site.google_analytics -%}
+    {%- include google-analytics.html -%}
+  {%- endif -%}
+</head>

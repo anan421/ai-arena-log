@@ -13,7 +13,7 @@ layout: default
       {%- if page.author -%}
         • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>
       {%- endif -%}
-      • <img src="https://hits.sh/anan421.github.io/ai-arena-log{{ page.url }}.svg?style=flat-square&label=views" alt="views" style="vertical-align: middle;">
+      • <img src="https://hits.sh/anan421.github.io/ai-arena-log{{ page.url }}.svg?style=flat-square&label=views" alt="Page view counter (not unique readers)" style="vertical-align: middle;">
     </p>
   </header>
 
@@ -21,6 +21,14 @@ layout: default
     {{ content }}
   </div>
 
+  <div class="arena-share" data-url="{{ page.url | absolute_url | escape }}" data-title="{{ page.title | escape }}" data-lang="{{ page.lang | escape }}">
+    <strong>{% if page.lang == 'en' %}Share this analysis{% else %}分享这篇分析{% endif %}</strong>
+    <button type="button" class="arena-copy" hidden>{% if page.lang == 'en' %}Copy link{% else %}复制链接{% endif %}</button>
+    <a href="https://twitter.com/intent/tweet?url={{ page.url | absolute_url | append: '?utm_source=x&utm_medium=social&utm_campaign=arena_share' | url_encode }}&amp;text={{ page.title | url_encode }}" rel="noopener noreferrer" target="_blank">X</a>
+    <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    <span class="arena-share-status" role="status"></span>
+  </div>
+  <script src="{{ '/assets/arena-share.js' | relative_url }}" defer></script>
   <hr>
   <script src="https://giscus.app/client.js"
         data-repo="anan421/ai-arena-log"
@@ -33,7 +41,7 @@ layout: default
         data-emit-metadata="0"
         data-input-position="bottom"
         data-theme="preferred_color_scheme"
-        data-lang="zh-CN"
+        data-lang="{% if page.lang == 'en' %}en{% else %}zh-CN{% endif %}"
         crossorigin="anonymous"
         async>
   </script>

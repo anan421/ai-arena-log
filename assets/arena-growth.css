@@ -1,0 +1,17 @@
+.arena-intro { margin: 1rem 0 2rem; padding: 1.1rem 1.3rem; background: #eff5fa; border-left: 4px solid #24658b; color: #152b37; }
+.arena-intro h2 { margin: .3rem 0 .75rem; font-size: 2rem; }
+.arena-eyebrow,.arena-label { color: #24658b; font-weight: 600; font-size: .85rem; margin-bottom: .45rem; }
+.arena-featured { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit,minmax(205px,1fr)); margin-bottom: 1.5rem; }
+.arena-featured article { border: 1px solid #d8e2e8; border-radius: 8px; padding: 1rem; }
+.arena-featured h3 { font-size: 1.1rem; line-height: 1.5; }
+.arena-featured p { font-size: .93rem; }
+.arena-method { border-top: 1px solid #dde6ec; padding-top: 1rem; }
+.arena-search { margin: 1.2rem 0; }
+.arena-search label { display: block; font-weight: 600; margin-bottom: .4rem; }
+.arena-search input { box-sizing: border-box; width: 100%; padding: .7rem; border: 1px solid #9bafbc; border-radius: 6px; font: inherit; }
+.arena-search input:focus-visible,.arena-share button:focus-visible { outline: 3px solid #24658b; outline-offset: 2px; }
+.arena-share { border-top: 1px solid #d8e2e8; padding: 1rem 0; margin-top: 1rem; font-size: .95rem; }
+.arena-share button { border: 1px solid #8fa8b7; border-radius: 5px; color: #164964; background: white; font: inherit; padding: .35rem .6rem; cursor: pointer; }
+.arena-share a { margin-left: .7rem; }
+.arena-share-status { margin-left: .5rem; }
+[hidden] { display: none !important; }

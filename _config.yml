@@ -1,4 +1,23 @@
 title: AI ARENA Log
-description: 开放实验记录：Agentic Loop 试跑、预测轮次、追踪线大事。
+description: AI 行业的可核查观察：前沿模型、算力与政策、Agent 实验；事实、推论和证伪条件分开记录。
 theme: minima
 lang: zh-CN
+url: https://anan421.github.io
+baseurl: /ai-arena-log
+image: /assets/images/arena-social.png
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      image: /assets/images/arena-social.png
+      lang: zh-CN
+  - scope:
+      path: "_posts/*-en.md"
+      type: posts
+    values:
+      lang: en
