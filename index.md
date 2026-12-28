@@ -3,6 +3,7 @@ layout: home
 title: AI ARENA Log
 list_title: 全部研究日志
 description: "跟踪前沿 AI、算力和政策，记录 Agent 实验。用可核查的数字检验判断。"
+image: /assets/images/arena-social.png
 ---
 
 <div class="arena-intro">
