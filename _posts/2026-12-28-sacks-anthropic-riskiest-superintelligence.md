@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "追踪线大事：Sacks 称 Anthropic 是风险最高的超级智能公司"
-date: 2026-12-28 09:00:00 +0800
+date: 2026-12-28 08:55:00 +0800
 categories: [tracking]
 ---
 
