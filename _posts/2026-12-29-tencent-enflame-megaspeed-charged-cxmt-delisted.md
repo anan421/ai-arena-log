@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "中国 AI 基建追踪：腾讯锁定燧原供给至 2028 年，新加坡起诉 Megaspeed，长鑫移出 1260H 清单"
-date: 2026-12-29 09:45:00 +0800
+date: 2026-12-29 09:40:00 +0800
 categories: [tracking]
 ---
 
